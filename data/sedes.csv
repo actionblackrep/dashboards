@@ -1,4 +1,6 @@
 apertura,apertura_prevista,branch_id,brand,centro_costos_id,city,country,db_cost_center,db_match,db_sugerido,display_name,estado,is_deleted,is_presale,key,m2,name,nueva,partner_id,partner_name,pendiente,punto_equilibrio,region_name,source,updated_at
+,,155,ACTION_EXPERIENCE,,MEDELLÍN,CO,,,,EAFIT,inactiva,0,1,CO:155,,Eafit,True,110,EVO,True,,ANTIOQUIA SUR,,
+,,156,ACTION_EXPERIENCE,,MEDELLÍN,CO,,,"{'id': 124, 'is_active': False, 'name': 'Santafe Medellin'}",Santa Fe Medellín,inactiva,0,1,CO:156,,SantaFeMedellin,True,111,EVO,True,,ANTIOQUIA SUR,,
 ,,139,ACTION_EXPERIENCE,233.0,JUIZ DE FORA,BR,"{'id': 233, 'is_active': True, 'name': 'Action Juiz De Fora'}",manual,,Juiz De Fora,inactiva,0,1,BR:139,,JuizDeFora,False,3,EVO,True,380.0,,admin,2026-11-06T16:08:14Z
 ,,124,RESETT,,ENVIGADO,CO,"{'id': 95, 'is_active': True, 'name': 'Resett Las Vegas'}",id,,Aftter Vegas,inactiva,0,0,CO:124,,ResettVegas,False,124,AX,True,0.0,RESETT,admin,2026-09-04T15:49:16Z
 ,,152,ACTION_EXPERIENCE,,"BOGOTÁ, D.C.",CO,"{'id': 306, 'is_active': True, 'name': 'Action Andino'}",id,,Andino,inactiva,0,1,CO:152,,Andino,False,107,EVO,True,450.0,BOGOTÁ NORTE,admin,2026-11-25T17:33:43Z
