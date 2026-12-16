@@ -1,10 +1,9 @@
 apertura,apertura_prevista,branch_id,brand,centro_costos_id,city,country,db_cost_center,db_match,db_sugerido,display_name,estado,is_deleted,is_presale,key,m2,name,nueva,partner_id,partner_name,pendiente,punto_equilibrio,region_name,source,updated_at
-,,155,ACTION_EXPERIENCE,,MEDELLÍN,CO,,,,EAFIT,inactiva,0,1,CO:155,,Eafit,True,110,EVO,True,,ANTIOQUIA SUR,,
-,,156,ACTION_EXPERIENCE,,MEDELLÍN,CO,,,"{'id': 124, 'is_active': False, 'name': 'Santafe Medellin'}",Santa Fe Medellín,inactiva,0,1,CO:156,,SantaFeMedellin,True,111,EVO,True,,ANTIOQUIA SUR,,
+,,157,ACTION_EXPERIENCE,,ENVIGADO,CO,,,,Calle Larga,inactiva,0,1,CO:157,,CalleLarga,True,101,EVO,True,,ANTIOQUIA SUR,,
 ,,139,ACTION_EXPERIENCE,233.0,JUIZ DE FORA,BR,"{'id': 233, 'is_active': True, 'name': 'Action Juiz De Fora'}",manual,,Juiz De Fora,inactiva,0,1,BR:139,,JuizDeFora,False,3,EVO,True,380.0,,admin,2026-11-06T16:08:14Z
 ,,124,RESETT,,ENVIGADO,CO,"{'id': 95, 'is_active': True, 'name': 'Resett Las Vegas'}",id,,Aftter Vegas,inactiva,0,0,CO:124,,ResettVegas,False,124,AX,True,0.0,RESETT,admin,2026-09-04T15:49:16Z
 ,,152,ACTION_EXPERIENCE,,"BOGOTÁ, D.C.",CO,"{'id': 306, 'is_active': True, 'name': 'Action Andino'}",id,,Andino,inactiva,0,1,CO:152,,Andino,False,107,EVO,True,450.0,BOGOTÁ NORTE,admin,2026-11-25T17:33:43Z
-,,137,ACTION_EXPERIENCE,,MEDELLÍN,CO,,,"{'id': 308, 'is_active': True, 'name': 'Action Aranjuez'}",Aranjuez,inactiva,0,1,CO:137,,Aranjuez,False,93,EVO,True,450.0,,admin,2026-09-01T23:12:31Z
+,,137,ACTION_EXPERIENCE,308.0,MEDELLÍN,CO,"{'id': 308, 'is_active': True, 'name': 'Action Aranjuez'}",manual,,Aranjuez,inactiva,0,1,CO:137,,Aranjuez,False,93,EVO,True,450.0,,admin,2026-12-16T11:51:54Z
 ,,141,ACTION_EXPERIENCE,246.0,MEDELLÍN,CO,"{'id': 246, 'is_active': True, 'name': 'Action Av Bolivariana'}",manual,,Av. Bolivariana,inactiva,0,1,CO:141,,AvBolivariana,False,92,EVO,True,450.0,ANTIOQUIA NORTE,admin,2026-11-06T16:08:14Z
 ,,144,ACTION_EXPERIENCE,,"BOGOTÁ, D.C.",CO,"{'id': 302, 'is_active': True, 'name': 'Action Avenida Chile'}",id,,Avenida Chile,inactiva,0,1,CO:144,,AvenidaChile,False,97,EVO,True,400.0,BOGOTÁ NORTE,admin,2026-11-06T16:08:44Z
 ,,133,ACTION_EXPERIENCE,,BELLO,CO,,,,Cabañas,inactiva,0,1,CO:133,,Cabañas,False,88,EVO,True,450.0,,admin,2026-09-01T23:12:31Z
@@ -12,6 +11,7 @@ apertura,apertura_prevista,branch_id,brand,centro_costos_id,city,country,db_cost
 ,,132,ACTION_EXPERIENCE,,COPACABANA,CO,,,,Copacabana,inactiva,0,1,CO:132,,Copacabana,False,87,EVO,True,450.0,,admin,2026-09-01T23:12:31Z
 ,2026-12-07,89,ACTION_EXPERIENCE,,CALI,CO,"{'id': 30, 'is_active': True, 'name': 'Action Country Mall'}",id,,Country Mall,activa,0,0,CO:89,1000.0,CountryMall,False,62,EVO,True,380.0,B/QUILLA - CALI - PEREIRA,admin,2026-11-30T16:47:23Z
 ,,136,ACTION_EXPERIENCE,,CARTAGENA,CO,"{'id': 238, 'is_active': True, 'name': 'Action Cristal Mall'}",id,,Cristal Mall,inactiva,0,1,CO:136,,CristalMall,False,91,EVO,True,450.0,,admin,2026-09-01T23:12:31Z
+,,155,ACTION_EXPERIENCE,,MEDELLÍN,CO,,,,EAFIT,inactiva,0,1,CO:155,,Eafit,False,110,EVO,True,450.0,ANTIOQUIA SUR,admin,2026-12-16T11:51:54Z
 ,,147,ACTION_EXPERIENCE,,ENVIGADO,CO,,,,El Colombiano,inactiva,0,1,CO:147,,ElColombiano,False,102,EVO,True,450.0,ANTIOQUIA SUR,admin,2026-11-25T17:33:43Z
 ,,135,ACTION_EXPERIENCE,,"BOGOTÁ, D.C.",CO,"{'id': 305, 'is_active': True, 'name': 'Action El Nogal'}",id,,El nogal,inactiva,0,1,CO:135,,Zetta55,False,90,EVO,True,450.0,,admin,2026-09-01T23:12:31Z
 ,,134,ACTION_EXPERIENCE,,MONTERÍA,CO,"{'id': 243, 'is_active': True, 'name': 'Action Evergreen Mall Monteria'}",id,,Evergreen Mall Monteria,inactiva,0,1,CO:134,,EvergreenMallMonteria,False,89,EVO,True,450.0,,admin,2026-09-23T16:24:46Z
@@ -20,6 +20,7 @@ apertura,apertura_prevista,branch_id,brand,centro_costos_id,city,country,db_cost
 ,,151,ACTION_EXPERIENCE,,"BOGOTÁ, D.C.",CO,,,,La Calleja,inactiva,0,1,CO:151,,LaCalleja,False,106,EVO,True,450.0,BOGOTÁ NORTE,admin,2026-11-25T17:33:43Z
 ,,129,ACTION_EXPERIENCE,230.0,CALI,CO,"{'id': 230, 'is_active': True, 'name': 'Action Oeste Cali'}",manual,,Oeste,inactiva,0,1,CO:129,,SantaTeresita,False,84,EVO,True,450.0,,admin,2026-11-06T16:08:14Z
 ,,150,ACTION_EXPERIENCE,,"BOGOTÁ, D.C.",CO,,,,Puente Largo,inactiva,0,1,CO:150,,PuenteLargo,False,105,EVO,True,450.0,BOGOTÁ NORTE,admin,2026-11-25T17:33:43Z
+,,156,ACTION_EXPERIENCE,,MEDELLÍN,CO,,,"{'id': 124, 'is_active': False, 'name': 'Santafe Medellin'}",Santa Fe Medellín,inactiva,0,1,CO:156,,SantaFeMedellin,False,111,EVO,True,450.0,ANTIOQUIA SUR,admin,2026-12-16T11:51:54Z
 ,,138,ACTION_EXPERIENCE,,SABANETA,CO,,,,Zaban,inactiva,0,1,CO:138,600.0,Zaban,False,94,EVO,True,450.0,,admin,2026-09-17T22:33:25Z
 ,,140,ACTION_EXPERIENCE,242.0,ARMENIA,CO,"{'id': 242, 'is_active': True, 'name': 'Action Armenia'}",manual,,Éxito Armenia,inactiva,0,1,CO:140,,ExitoArmenia,False,42,EVO,True,450.0,,admin,2026-11-06T16:08:14Z
 ,,122,ACTION_EXPERIENCE,235.0,QUITO,EC,"{'id': 235, 'is_active': True, 'name': 'Action Black Koen'}",manual,,Action Black Kōen,inactiva,0,1,EC:122,,Koen,False,122,AX,True,450.0,SIERRA,admin,2026-11-25T17:33:43Z
